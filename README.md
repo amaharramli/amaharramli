@@ -99,9 +99,6 @@ tools:      [Git, GitHub, VS Code, Vercel, Telegram Bot API]
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=amaharramli&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF3B3B&icon_color=FF3B3B&text_color=C9D1D9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amaharramli&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF3B3B&text_color=C9D1D9" />
-
 ```console
 ali@baku:~$ exit
 connection closed — thanks for stopping by. open to hackathon teams & security projects.
