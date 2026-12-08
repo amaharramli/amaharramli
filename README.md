@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF3B3B&center=true&vCenter=true&width=640&lines=%3E+whoami%3A+Ali+Maharramli;%3E+role%3A+Red+Team+trainee+%C2%B7+AI+builder;%3E+mission%3A+learn+how+systems+break" alt="typing intro" />
 
 <a href="mailto:daenbyyy@gmail.com"><img src="https://img.shields.io/badge/-daenbyyy@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=FF3B3B" /></a>
-<a href="https://www.linkedin.com/in/redmaharramli/"><img src="https://img.shields.io/badge/-redmaharramli-0d1117?style=flat-square&logo=linkedin&logoColor=FF3B3B" /></a>
+<a href="https://www.linkedin.com/in/redmaharramli/"><img src="https://img.shields.io/badge/-redmaharramli-0d1117?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGM0IzQiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" /></a>
 <img src="https://img.shields.io/badge/-Baku,_Azerbaijan-0d1117?style=flat-square&logo=googlemaps&logoColor=FF3B3B" />
 
 </div>
